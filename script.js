@@ -18,7 +18,7 @@ const projects = [
     title: "Decidesh",
     description: "Online website that helps users pick what to eat, with the intention of cutting down on choosing time",
     category: "Business",
-    image: "decimage.jpeg",
+    image: "decImage.jpeg",
     skills: ["HTML", "CSS", "Database", "Business"]
   },
   {
