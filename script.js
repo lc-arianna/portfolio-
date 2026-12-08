@@ -18,7 +18,7 @@ const projects = [
     title: "Decidesh",
     description: "Online website that helps users pick what to eat, with the intention of cutting down on choosing time",
     category: "Business",
-    image: "decImage.jpeg",
+    image: "decidesh.jpeg",
     skills: ["HTML", "CSS", "Database", "Business"]
   },
   {
@@ -39,7 +39,7 @@ const projects = [
     title: "WDS Laundry Service",
     description: "Created as an online laundry service such as NimNim for example. Complete with online ordering, customer contact service, and online database",
     category: "Business",
-    image: "WDS.jpeg",
+    image: "wdslaundry.jpeg",
     skills: ["HTML", "Database", "Business", "CSS"]
   }
 ];
