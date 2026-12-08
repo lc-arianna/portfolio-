@@ -39,7 +39,7 @@ const projects = [
     title: "WDS Laundry Service",
     description: "Created as an online laundry service such as NimNim for example. Complete with online ordering, customer contact service, and online database",
     category: "Business",
-    image: "wds.jpeg",
+    image: "WDS.jpeg",
     skills: ["HTML", "Database", "Business", "CSS"]
   }
 ];
