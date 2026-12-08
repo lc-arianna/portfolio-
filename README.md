@@ -1,4 +1,4 @@
-# [Team Name] Portfolio
+# Arianna Portfolio
 
 ITC 240 Web Fluency, Fall 2026
 
@@ -10,21 +10,21 @@ this is a sight that introduces me professionally, and explores my academic and 
 
 ## Live site
 
-Not published
+Published on GitHub
 
 ## Features
 
-- **Dark mode toggle (click):** [In your own words, 1 or 2 sentences.]
-- **Projects built from an array (none, runs on load):** [In your own words.]
-- **Category filter buttons (click):** [In your own words.]
-- **Contact form validation and live counter (submit and input):** [In your own words.]
-- **Technical Skills button on project cards (click):** [In your own words.]
+- DarkMode: this will adjust lighting for preference, this is done using the first few lines in the java file. Const darkModeButton = document... attches the variable to the button in the html file. then Function toggleDarkmode runs the command each time button is pressed. 
+- Project category filter: these buttons filter projects based on their main purpose. 
+- Projects built from an arry: if one is erased or added, then a card is added or removed. 
+- Contact form: cheks input and shows red message if it doesnt meet character count minimum. using this line; if (message.length < 20) 
+- Technical skills button: this button shows and hides the technical skills display. This is done using t/f varibale. each side is asssigned the variable so the card flips back and forth. the event listener click helps run the function response. 
 
 ## How to run it
-
-1. Download or clone the project folder.
-2. Keep index.html, styles.css, script.js and the images folder together.
-3. Double-click index.html to open it in Google Chrome.
+1. Go to the project's GitHub repository at (https://github.com/lc-arianna/portfolio-).
+2. Click the green **code** button, then **Download ZIP**.
+3. Unzip the folder and keep `index.html`, `styles.css`, `script.js` and the `images` folder together.
+4. Double-click `index.html` to open it in Google Chrome
 
 ## Files
 
@@ -45,5 +45,5 @@ I created the project myself, and completed everything.
 
 ## Credits
 
-- Images: profile and project illustrations are simple SVG graphics generated with Claude.
+- Images: profile and project illustrations are simple SVG graphics generated with AI (Claude, and ChatGpt)
 - AI tools: Claude was used to draft the starter code for index.html, styles.css, script.js and this README. [Add what you changed and learned.]
