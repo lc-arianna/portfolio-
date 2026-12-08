@@ -46,4 +46,4 @@ I created the project myself, and completed everything.
 ## Credits
 
 - Images: profile and project illustrations are simple SVG graphics generated with AI (Claude, and ChatGpt)
-- AI tools: Claude was used to draft the starter code for index.html, styles.css, script.js and this README. [Add what you changed and learned.]
+- AI tools: Claude was used to draft the starter code for index.html, styles.css, script.js
