@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arianna Chavez Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="site-name">Get to Know Me</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="darkModeButton" type="button">Dark mode</button>
+  </header>
+
+  <main>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+      <h1>Arianna Chavez</h1>
+
+      <p class="tagline">
+        I am Arianna and I am an IT student who is located in Boston MA
+      </p>
+
+      <div class="profile-row">
+        <figure>
+          <img
+            src="achv.jpeg"
+            alt="Photo of Arianna Chavez"
+            width="160"
+            height="160"
+          >
+          <figcaption>Arianna Chavez</figcaption>
+        </figure>
+      </div>
+
+      <a class="button" href="#projects">See my projects</a>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>
+        I am a full time student who studies IT, and I also work for the
+        MBTA working in the accessibility office. I hope to graduate and
+        use my IT degree in some way to help expand efficiency in the
+        workplace, such as speeding up data formatting with Excel sheets
+        or in any other way in the future.
+      </p>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div id="filterButtons">
+        <button
+          type="button"
+          class="filter-button active"
+          data-category="all"
+        >
+          All
+        </button>
+
+        <button
+          type="button"
+          class="filter-button"
+          data-category="Web"
+        >
+          Web
+        </button>
+
+        <button
+          type="button"
+          class="filter-button"
+          data-category="Data"
+        >
+          Data
+        </button>
+
+        <button
+          type="button"
+          class="filter-button"
+          data-category="Business"
+        >
+          Business
+        </button>
+
+      </div>
+
+      <div id="projectContainer"></div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <ul>
+        <li>Clear written and verbal communication</li>
+        <li>Teamwork and collaboration</li>
+        <li>Problem solving</li>
+        <li>Research and critical reading</li>
+        <li>Attention to detail and organized</li>
+      </ul>
+    </section>
+
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience">
+      <h2>Education and Experience</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Where</th>
+            <th>Role or degree</th>
+            <th>Dates</th>
+            <th>What you did</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Boston Prep</td>
+            <td>Diploma</td>
+            <td>2015-2021</td>
+            <td>Student</td>
+          </tr>
+
+          <tr>
+            <td>UMass Boston</td>
+            <td>Student</td>
+            <td>Current</td>
+            <td>Full Time Student</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>Arianna Chavez: leonchavezarianna@gmail.com</p>
+
+      <form id="contactForm" novalidate>
+
+        <!-- Name -->
+        <label for="nameInput">Name</label>
+        <input type="text" id="nameInput" name="name">
+        <p id="nameError" class="error-message"></p>
+
+        <!-- Email -->
+        <label for="emailInput">Email</label>
+        <input type="email" id="emailInput" name="email">
+        <p id="emailError" class="error-message"></p>
+
+        <!-- Message -->
+        <label for="messageInput">Message</label>
+        <textarea
+          id="messageInput"
+          name="message"
+          rows="5"
+          maxlength="200"
+        ></textarea>
+        <span id="charCounter">0/200</span>
+        <p id="messageError" class="error-message"></p>
+
+        <!-- Submit Button -->
+        <button type="submit">Send</button>
+
+      </form>
+
+      <p id="thankYou" class="hidden"></p>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Arianna Chavez &copy;
+      <span id="currentYear"></span>
+    </p>
+
+    <p>
+      <a
+        href="https://www.linkedin.com/"
+        target="_blank"
+        rel="noopener"
+      >
+        LinkedIn
+      </a>
+    </p>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
