@@ -10,7 +10,7 @@ this is a sight that introduces me professionally, and explores my academic and 
 
 ## Live site
 
-Published on GitHub
+Published on GitHub: https://lc-arianna.github.io/portfolio-/ 
 
 ## Features
 
