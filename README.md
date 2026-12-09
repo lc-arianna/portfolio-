@@ -38,7 +38,7 @@ Published on GitHub: https://lc-arianna.github.io/portfolio-/
 I learned from this project how to use java more, I am not the best with java and have struggled with it in the past. I am not confident yet with java but working with java myself has strengthened my understanding
 
 ## A problem I solved
-The contact section was not working. When a user message is inputed, it would not go to my email so I did some troubleshooting. using a service called formspree, any responses submitted to the contact section will not be received and kept record of. 
+When I was checking my work, I noticed that two of the images werent showing. So I changed the name of the JPEG files that contained labels with caps. When uploaded and published on github the images werent loading correclty. after changing it the images now show. 
 
 ## Who did what
 I created the project myself, and completed everything.
